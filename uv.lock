@@ -48,7 +48,7 @@ wheels = [
 
 [[package]]
 name = "casparser"
-version = "1.5.0"
+version = "1.5.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "casparser-isin" },
@@ -59,9 +59,9 @@ dependencies = [
     { name = "python-dateutil" },
     { name = "rich" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ce/a9/26b5c92f60a6c1521cc25cc41dafa52d6e4819e84f0155fd4fa0af1b7cef/casparser-1.5.0.tar.gz", hash = "sha256:2ec96f40bc0ab7a93bf7beeacdf38b0aaeab16d069e4bfd1a225cb585940ebcd", size = 94622, upload-time = "2026-12-08T04:20:29.395Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c0/4c/e4e401269a3473fcb71318f362c928cb269798df78a0149d0276d270abf6/casparser-1.5.1.tar.gz", hash = "sha256:efd3cefbe186ffa2c01c5e55805097d522f50537a1c59caf15336a1233d382a2", size = 97232, upload-time = "2026-12-24T02:31:49.647Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/ec/0a/722366b5f27657ea74a6e8aa8d481c4e657211b62e9150076267dc9540fc/casparser-1.5.0-py3-none-any.whl", hash = "sha256:37c385889422d76b69ecf2d73a0ba0a090a9faf71a32a91f08abd6ab75dc3059", size = 104453, upload-time = "2026-12-08T04:20:28.441Z" },
+    { url = "https://files.pythonhosted.org/packages/ac/d7/58dc2535b27460dbc03b20e279124fc4c2267479597fb72e8c58901b31cb/casparser-1.5.1-py3-none-any.whl", hash = "sha256:9bce91b609061b27e399bbb9192f5d7cc895057ead2428d62af070fbf22befca", size = 107607, upload-time = "2026-12-24T02:31:48.277Z" },
 ]
 
 [[package]]
